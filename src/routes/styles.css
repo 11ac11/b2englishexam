@@ -16,6 +16,10 @@
 	color: var(--color-text);
 }
 
+html {
+	scroll-behavior: smooth;
+}
+
 body {
 	min-height: 100vh;
 	margin: 0;
@@ -100,6 +104,7 @@ pre {
 
 .exam-part {
 	margin-top: 3rem;
+	scroll-margin-top: 1rem;
 	background: var(--color-theme-1);
 	width: 100%;
 	position: relative;

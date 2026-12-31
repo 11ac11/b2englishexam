@@ -1,4 +1,4 @@
-<div class="exam-part">
+<div class="exam-part" id="part-1">
   <div class="text-column">
     <h1>Reading & Use of English - Part 1</h1>
     <h2>

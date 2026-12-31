@@ -1,4 +1,4 @@
-<div class="exam-part">
+<div class="exam-part" id="part-4">
   <div class="text-column">
     <h1>Speaking - Part 4</h1>
     <h2>What is speaking part 4 like in the B2 First Certificate exam?</h2>

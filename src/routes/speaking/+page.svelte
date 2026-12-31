@@ -20,19 +20,19 @@
     complete:
   </p>
   <ol>
-    <li><a href="/">Part 1 - Personal interview</a></li>
+    <li><a href="#part-1">Part 1 - Personal interview</a></li>
     <li>
-      <a href="/"
+      <a href="#part-2"
         >Part 2 - Comparing two photographs (also called 'long turn')</a
       >
     </li>
     <li>
-      <a href="/"
+      <a href="#part-3"
         >Part 3 - Discussion with a partner about a topic where you have come to
         a decision</a
       >
     </li>
-    <li><a href="/">Part 4 - A conversation about themes from part 3</a></li>
+    <li><a href="#part-4">Part 4 - A conversation about themes from part 3</a></li>
   </ol>
   <p>
     There are two examiners in the room, one who asks you questions and one who

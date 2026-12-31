@@ -22,13 +22,13 @@
 
   <p>The test has seven sections and takes 75 minutes:</p>
   <ol>
-    <li><a href="/">Part 1 - multiple choice cloze</a></li>
-    <li><a href="/">Part 2 - open cloze, text with gaps</a></li>
-    <li><a href="/">Part 3 - word formation</a></li>
-    <li><a href="/">Part 4 - key word transformations</a></li>
-    <li><a href="/">Part 5 - text with 6 multiple choice questions</a></li>
-    <li><a href="/">Part 6 - text with 6 sentences missing</a></li>
-    <li><a href="/">Part 7 - multiple matching, 10 questions</a></li>
+    <li><a href="#part-1">Part 1 - multiple choice cloze</a></li>
+    <li><a href="#part-2">Part 2 - open cloze, text with gaps</a></li>
+    <li><a href="#part-3">Part 3 - word formation</a></li>
+    <li><a href="#part-4">Part 4 - key word transformations</a></li>
+    <li><a href="#part-5">Part 5 - text with 6 multiple choice questions</a></li>
+    <li><a href="#part-6">Part 6 - text with 6 sentences missing</a></li>
+    <li><a href="#part-7">Part 7 - multiple matching, 10 questions</a></li>
   </ol>
 </div>
 
